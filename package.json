@@ -1,0 +1,30 @@
+{
+  "name": "pidoxear-web",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "scripts": {
+    "build": "vite build",
+    "build:watch": "vite build --watch --mode development",
+    "dev": "npm run build && concurrently -k \"npm run build:watch\" \"tsx server.ts\"",
+    "start": "npm run build && node --import tsx server.ts"
+  },
+  "dependencies": {
+    "@mariozechner/pi-coding-agent": "^0.65.0",
+    "@pierre/diffs": "^1.1.0-beta.18",
+    "@solid-primitives/event-listener": "^2.4.5",
+    "@solid-primitives/media": "^2.3.3",
+    "@solid-primitives/resize-observer": "^2.1.3",
+    "solid-js": "^1.9.9"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.13",
+    "@types/node": "^22.10.5",
+    "concurrently": "^9.2.1",
+    "tailwindcss": "^4.1.13",
+    "tsx": "^4.20.3",
+    "typescript": "^5.9.2",
+    "vite": "^7.1.5",
+    "vite-plugin-solid": "^2.11.8"
+  }
+}
